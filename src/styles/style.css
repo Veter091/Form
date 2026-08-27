@@ -1,0 +1,146 @@
+@font-face {
+  font-family: "Karla";
+  src: url("/src/assets/fonts/Karla-Regular.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+body {
+  font-family: "Karla";
+  background-color: #e0f1e8;
+}
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.content {
+  width: 736px;
+  height: auto;
+  box-sizing: border-box;
+  background-color: #ffffff;
+  margin-top: 90px;
+  border-radius: 10px;
+  padding: 40px;
+}
+
+.block-title {
+  display: flex;
+}
+
+.block-title__text {
+  font-size: 32px;
+  font-weight: bold;
+  color: #2a4144;
+}
+
+.block-name {
+  display: flex;
+  margin-top: 32px;
+}
+
+.text {
+  font-size: 16px;
+  line-height: 1.5;
+  color: #2a4144;
+}
+
+.name {
+  width: 320px;
+  height: 50px;
+  border: 1px solid #86a2a5;
+  border-radius: 10px;
+  font-size: 20px;
+  padding: 0px 5px;
+}
+
+.block-name__first,
+.block-name__last {
+  display: flex;
+  flex-direction: column;
+}
+
+.block-name__first {
+  margin-right: 16px;
+}
+
+.block-email {
+  margin-top: 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+.email {
+  width: 656px;
+  min-height: 51px;
+  border: 1px solid #86a2a5;
+  border-radius: 10px;
+  font-size: 20px;
+  padding: 0px 5px;
+}
+
+.block-query {
+  margin-top: 24px;
+}
+
+.block-query__radio {
+  display: flex;
+}
+
+.block-query__radio {
+  margin-top: 16px;
+}
+
+.block-query__radio__border1 {
+  margin-right: 16px;
+  display: flex;
+  align-items: center;
+  padding-left: 10px;
+}
+
+.block-query__radio__border2 {
+  padding-left: 10px;
+  display: flex;
+  align-items: center;
+}
+
+.name-last {
+  width: 656px;
+  min-height: 105px;
+  border: 1px solid #86a2a5;
+  border-radius: 10px;
+  font-size: 20px;
+  padding: 10px;
+  
+}
+
+.block-message {
+  display: flex;
+  flex-direction: column;
+  margin-top: 24px;
+}
+
+.block-agree {
+    margin-top: 40px;
+}
+
+.block-button {
+    margin-top: 40px
+}
+
+.input-submit {
+    width: 656px;
+    height: 59px;
+    border: 1px solid #0C7D69;
+    background-color: #0C7D69;
+    border-radius: 10px;
+
+    font-family: "Karla";
+    font-weight: bold;
+    color: #FFFFFF;
+    font-size: 18px;
+    line-height: 1.5;
+}

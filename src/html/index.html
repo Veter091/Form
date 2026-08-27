@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form</title>
+    <link rel="stylesheet" href="/src/styles/style.css" />
+  </head>
+  <body>
+    <form class="wrapper">
+      <form class="content">
+        <div class="block-title">
+          <div class="block-title__text">Contact Us</div>
+        </div>
+        <div class="block-name">
+          <div class="block-name__first">
+            <label class="text" for="username"> First Name *</label>
+            <input
+              class="name"
+              type="text"
+              id="username"
+              name="username"
+              size="4"
+            />
+          </div>
+          <div class="block-name__last">
+            <label class="text" for="lastname"> Last Name *</label>
+            <input class="name" type="text" id="lastname" name="lastname" />
+          </div>
+        </div>
+        <div class="block-email">
+          <label class="text" for="email">Email Address *</label>
+          <input class="email" type="email" id="email" name="email" />
+        </div>
+        <div class="block-query">
+          <div class="block-query__text text">Query Type</div>
+          <div class="block-query__radio">
+            <div class="block-query__radio__border1 name">
+              <input type="radio" id="general" name="query" />
+              <label class="text" for="general">General Enquiry</label>
+            </div>
+            <div class="block-query__radio__border2 name">
+              <input type="radio" id="support" name="query" />
+              <label class="text" for="support">Support Request</label>
+            </div>
+          </div>
+        </div>
+        <div class="block-message">
+          <label class="text" for="messege">Message *</label>
+          <textarea class="name-last" name="messege" id="messege"></textarea>
+        </div>
+        <div class="block-agree">
+          <input type="checkbox" name="checkbox" id="agree" />
+          <label class="text" for="agree"
+            >I consent to being contacted by the team *</label
+          >
+        </div>
+        <div class="block-button">
+          <input class="input-submit" type="submit"  name="button" value="Submit"></input>
+      </div>
+    </form>
+  </body>
+</html>
