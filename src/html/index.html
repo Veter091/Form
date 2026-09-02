@@ -1,14 +1,16 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Form</title>
+    <script src="/src/js/index.js"></script>
     <link rel="stylesheet" href="/src/styles/style.css" />
+
   </head>
   <body>
     <form class="wrapper">
-      <form class="content">
+      <div class="content">
         <div class="block-title">
           <div class="block-title__text">Contact Us</div>
         </div>
@@ -36,18 +38,20 @@
           <div class="block-query__text text">Query Type</div>
           <div class="block-query__radio">
             <div class="block-query__radio__border1 name">
-              <input type="radio" id="general" name="query" />
+              <input type="radio" id="general" name="query" value="general"
+              required />
               <label class="text" for="general">General Enquiry</label>
-            </div>
+            </div>  
             <div class="block-query__radio__border2 name">
-              <input type="radio" id="support" name="query" />
+              <input type="radio" id="support" name="query" value="support"
+              required/>
               <label class="text" for="support">Support Request</label>
             </div>
           </div>
         </div>
         <div class="block-message">
-          <label class="text" for="messege">Message *</label>
-          <textarea class="name-last" name="messege" id="messege"></textarea>
+          <label class="text" for="message">Message *</label>
+          <textarea class="name-last" name="message" id="message"></textarea>
         </div>
         <div class="block-agree">
           <input type="checkbox" name="checkbox" id="agree" />
@@ -56,7 +60,13 @@
           >
         </div>
         <div class="block-button">
-          <input class="input-submit" type="submit"  name="button" value="Submit"></input>
+          <input
+            class="input-submit"
+            type="submit"
+            name="button"
+            value="Submit"
+          />
+        </div>
       </div>
     </form>
   </body>
